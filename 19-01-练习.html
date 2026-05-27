@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      margin-top: 50px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <script>
+    while (true) {
+      let str = prompt('你爱我吗？>_<')
+      if (str === '爱') {
+        alert('我也爱你>o<')
+        document.write(`
+        <div class="box">
+        
+        <img src="../imge/爱心jpg.png" alt="爱心">
+        </div>
+        `)
+        break
+      }
+    }
+  </script>
+
+</body>
+
+</html>
